@@ -1,0 +1,24 @@
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+# Changes here will be overwritten by Copier
+# NEVER EDIT MANUALLY
+# INSTEAD: run a recopy or update command
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+_commit: b686c2f
+_src_path: https://github.com/caporaso-lab/plugin-template.git
+author_email: solheetucker@gmail.com
+author_name: Solhee Tucker
+license: MIT
+module_name: q2_dwq2
+package_name: q2-dwq2
+plugin_description: 'This project was created by following the QIIME 2 tutorial “A
+    step-by-step guide to building your first QIIME 2 plugin.”
+
+    It was built for learning purposes, focusing on plugin structure, method registration,
+    and visualization.
+
+    '
+plugin_name: dwq2
+plugin_short_description: Plugin template.
+project_url: https://github.com/ssolh2906/q2-dwq2
+target_distro: tiny
