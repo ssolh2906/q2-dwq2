@@ -18,9 +18,7 @@ plugin = Plugin(
     version=__version__,
     website="https://github.com/ssolh2906/q2-dwq2",
     package="q2_dwq2",
-    description="This project was created by following the QIIME 2 tutorial “A step-by-step guide to building your first QIIME 2 plugin.”
-It was built for learning purposes, focusing on plugin structure, method registration, and visualization.
-",
+    description="This project was created by following the QIIME 2 tutorial “A step-by-step guide to building your first QIIME 2 plugin.” It was built for learning purposes, focusing on plugin structure, method registration, and visualization.",
     short_description="Plugin template.",
     # The plugin-level citation of 'Caporaso-Bolyen-2024' is provided as
     # an example. You can replace this with citations to other references
