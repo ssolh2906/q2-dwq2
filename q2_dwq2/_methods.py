@@ -19,9 +19,13 @@ def nw_align(seq1: DNAIterator,
     """
     Needleman-Wunsch global pairwise sequence alignment.
     NW doesn't need a wrapper function, but I'm writing one to learn QIIME2 Plugins.
+
+    Notes:
+        typehints are for other tools than Python. (QIIME2)
+        MSA: Multiple sequence alignment
     """
-    seq1 = next(iter(seq1))
-    seq2 = next(iter(seq2))
+    seq1 = next(iter(seq1)) # QIIME2 does not have 1 DNA seq type.
+    seq2 = next(iter(seq2)) # Therefore, just take the first one.
 
     msa, _, _ = global_pairwise_align_nucleotide(
         seq1=seq1,
